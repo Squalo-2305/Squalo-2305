@@ -1,16 +1,14 @@
-## Hi there 👋
+About Me
+---
+🎓 Graduated in Information Security from Ho Chi Minh City University of Information Technology
 
-<!--
-**Squalo-2305/Squalo-2305** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Cybersecurity Engineer interested in **Reverse Engineering, Security Research, and Application Security**.
 
-Here are some ideas to get you started:
+- 🔬 Exploring software internals and security mechanisms
+- 🛡️ Researching application security and vulnerabilities
+- 💻 Building tools for security analysis and automation
+- 📚 Continuously learning and experimenting
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Languages & Tools:** C++ · Python · C# · Java · Qt
+
+> Understanding how things work is the first step toward understanding how to secure them.
